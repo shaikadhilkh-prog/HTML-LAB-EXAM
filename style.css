@@ -1,0 +1,52 @@
+body{
+    margin:0;
+    font-family: Arial;
+    text-align: center;
+}
+
+header{
+    background: navy;
+    color: white;
+    padding: 20px;
+    display:flex;
+    justify-content: space-between;
+}
+
+
+
+nav a{
+    color: white;
+    margin: 10px;
+    text-decoration: none;
+}
+
+
+
+div, .grid{
+    display:grid;
+    grid-template-columns: repeat(3,1fr);
+    padding:20px;
+    text-align: center;
+    background: lightblue;
+    margin: auto;
+
+}
+
+footer{
+    background: navy;
+    color:white;
+    text-align: center;
+    padding: 10px;
+}
+
+@media(max-width){
+    header{
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .grid{
+        grid-template-columns: 1fr;
+    }
+
+}
